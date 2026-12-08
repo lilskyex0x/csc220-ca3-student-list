@@ -2,46 +2,24 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Live User Directory</title>
+    <title>Student Directory</title>
     <style>
       body {
         font-family: Arial, sans-serif;
-        max-width: 520px;
+        max-width: 420px;
         margin: 40px auto;
-      }
-      button {
-        padding: 8px 16px;
-        cursor: pointer;
-      }
-      #status {
-        color: #555555;
-        margin: 12px 0;
-      }
-      #status.error {
-        color: #b91c1c;
-        font-weight: bold;
-      }
-      ul {
-        padding: 0;
       }
       li {
         list-style: none;
-        padding: 8px 10px;
+        padding: 8px;
         margin: 6px 0;
-        background: #f3f4f6;
-      }
-      li span {
-        color: #2563eb;
+        background: #eeeeee;
       }
     </style>
     <script src="app.js" defer></script>
   </head>
   <body>
-    <h1>Live User Directory</h1>
-
-    <button id="load">Load users</button>
-    <p id="status">Click the button to load the users.</p>
-    <ul id="users"></ul>
+    <h1>Student Directory</h1>
+    <ul id="list"></ul>
   </body>
 </html>
