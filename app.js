@@ -4,6 +4,8 @@ const list = document.querySelector("#list");
 
 list.innerHTML = students.map((name) => `<li>${name}</li>`).join("");
 
+document.title = `Student Directory (${students.length})`;
+
 // // ----- Part 2: practise promises -----
 
 // const delay = (ms, value) =>
